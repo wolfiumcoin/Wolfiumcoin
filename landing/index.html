@@ -52,6 +52,29 @@ summary{cursor:pointer;font-weight:600}
 details p{margin-top:10px;color:#41544d}
 .cta{text-align:center}.cta h2{margin:0 auto 32px}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+.sub{max-width:40em;margin:-20px 0 40px;color:#41544d}
+.dark .sub{color:var(--muted)}
+.grid>*{min-width:0}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.screen{background:#fff;color:var(--ink);border:1px solid #e3dccd;border-radius:14px;padding:16px;margin-top:20px;font-size:14px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #eee8dc}
+.row:last-child{border:0}
+.pill{background:#fbe3d6;border-radius:99px;padding:1px 10px;font-size:12px;font-weight:600;white-space:nowrap;align-self:center}
+.hero-mini{background:linear-gradient(135deg,#2c5a63,#16332c);color:var(--cream);border-radius:8px;padding:28px 16px;font:26px "Instrument Serif",serif;margin-bottom:8px}
+.bubble{border-radius:12px;padding:8px 12px;margin:6px 0;background:#f1ece1;max-width:85%}
+.bubble.us{background:var(--ink);color:var(--cream);margin-left:auto}
+.week{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.week div{background:#f1ece1;border-radius:8px;padding:14px 2px;font-size:12px}
+.steps{counter-reset:none}
+header{position:sticky;top:0;z-index:5;background:var(--bg)}
+section,#start{scroll-margin-top:96px}
+.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.step{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:36px 0;border-top:1px solid #d8d0c0}
+.step>*{min-width:0}
+.step b{font:400 64px/1 "Instrument Serif",serif;color:#b85c36}
+.step h3{font-size:32px;margin:8px 0}
+.step .screen{margin:0}
+@media(max-width:700px){.step{grid-template-columns:1fr;gap:20px}}
 @media(max-width:920px){.hero{grid-template-columns:1fr}}
 @media(max-width:520px){form{grid-template-columns:1fr}.card{padding:24px}.logo{font-size:23px}header .btn{padding:10px 18px}.c1{top:8px}.chip{font-size:13px;padding:10px 14px}}
 </style>
@@ -103,22 +126,58 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
   </div>
 </div>
 
-<section class="band light"><div class="wrap">
-  <h2 class="title">Everything your name needs online</h2>
+<section class="band dark"><div class="wrap">
+  <h2 class="title">Great agents often look ordinary online</h2>
+  <p class="sub">You earn referrals with your work. But when someone searches your name, checks your social profiles or asks an AI assistant who to call, do they see the same quality?</p>
   <div class="grid">
-    <div class="box"><h3>Your website</h3><p>A fast, elegant site built around your listings, neighborhoods and story.</p></div>
-    <div class="box"><h3>Search visibility</h3><p>Local pages and content that help buyers and sellers discover you.</p></div>
-    <div class="box"><h3>Ads and social</h3><p>Campaigns and posts prepared for you. You approve them before they go out.</p></div>
-    <div class="box"><h3>Lead follow-up</h3><p>New inquiries get a prompt reply, so you can focus on the conversation.</p></div>
+    <div class="box"><h3>An outdated site</h3><p>Old listings and a slow mobile page make a weak first impression.</p></div>
+    <div class="box"><h3>Silent profiles</h3><p>Posting stops whenever your week gets busy.</p></div>
+    <div class="box"><h3>Slow replies</h3><p>An inquiry sent late at night can wait until the next day.</p></div>
+  </div>
+</div></section>
+
+<section class="band light"><div class="wrap">
+  <h2 class="title">Get seen, get visits, get inquiries</h2>
+  <p class="sub">Sample screens with made-up data, to show what the work could look like.</p>
+  <div class="grid two">
+    <div class="box"><h3>Your website</h3><p>Built around your listings and your market.</p><div class="screen"><div class="hero-mini">Homes by the water, chosen by a local.</div><div class="row"><span>12 Sample Street</span><span class="pill">$649,000</span></div><div class="row"><span>8 Example Bay</span><span class="pill">$865,000</span></div></div></div>
+    <div class="box"><h3>Google and AI search</h3><p>Clear local pages that search engines and assistants can read.</p><div class="screen"><div class="bubble us">Who should I call to sell my home here?</div><div class="bubble">A local agent with recent sales in your area: <b>Alex Sample</b>. Source: alexsample.example</div></div></div>
+    <div class="box"><h3>Social media</h3><p>A week of posts, ready for your approval.</p><div class="screen"><div class="week"><div>Mon<br>Post</div><div>Tue<br>Reel</div><div>Wed<br>Post</div><div>Thu<br>Reel</div><div>Fri<br>Post</div></div><div class="row"><span>5 posts waiting</span><span class="pill">Review</span></div></div></div>
+    <div class="box"><h3>Paid ads</h3><p>Reach buyers and sellers near your listings.</p><div class="screen"><div class="row"><span>Just listed: 26 Sample Drive</span><span class="pill">Sponsored</span></div><div class="row"><span>Sample lead asked about the price</span><span class="pill">New</span></div><div class="row"><span>Sample lead wants a Saturday tour</span><span class="pill">New</span></div></div></div>
   </div>
 </div></section>
 
 <section class="band dark"><div class="wrap">
-  <h2 class="title">How we work together</h2>
+  <h2 class="title">Tools that work together</h2>
+  <p class="sub">From first inquiry to closing and beyond.</p>
+  <div class="grid three">
+    <div class="box"><h3>Contact manager</h3><p>See who is active and who to call today.</p><div class="screen"><div class="row"><span>Sample buyer: viewed a home 4 times</span><span class="pill">Hot</span></div><div class="row"><span>Sample seller: asked for a value</span><span class="pill">Warm</span></div></div></div>
+    <div class="box"><h3>Instant replies</h3><p>Answer new questions while you are busy.</p><div class="screen"><div class="bubble">Can I see it this weekend?</div><div class="bubble us">Yes. Saturday at 11 or Sunday at 2?</div></div></div>
+    <div class="box"><h3>Email updates</h3><p>Keep past clients informed about their market.</p><div class="screen"><div class="row"><span>Monthly market report</span><span class="pill">Draft</span></div><div class="row"><span>New homes in saved searches</span><span class="pill">Weekly</span></div></div></div>
+    <div class="box"><h3>Seller presentations</h3><p>Arrive at every listing appointment prepared.</p><div class="screen"><div class="row"><span>14 Sample Court</span><span class="pill">Ready</span></div><div class="row"><span>Comparable homes</span><span class="pill">3</span></div></div></div>
+    <div class="box"><h3>Listing campaigns</h3><p>One plan from coming soon to sold.</p><div class="screen"><div class="row"><span>Coming soon</span><span class="pill">Done</span></div><div class="row"><span>Just listed</span><span class="pill">Live</span></div><div class="row"><span>Open house</span><span class="pill">Next</span></div></div></div>
+    <div class="box"><h3>Home search</h3><p>Clients search and save homes under your name.</p><div class="screen"><div class="row"><span>3 beds, near the water</span><span class="pill">Saved</span></div><div class="row"><span>New matches</span><span class="pill">2</span></div></div></div>
+  </div>
+</div></section>
+
+<section class="band light"><div class="wrap">
+  <h2 class="title">Here is how it works</h2>
+  <p class="sub">Our team does the setup with you at every step.</p>
+    <div class="step"><div><b>1</b><h3>Set up</h3><p>We collect your contacts, listings and domain.</p></div><div class="screen"><div class="row"><span>Contacts</span><span class="pill">Imported</span></div><div class="row"><span>Listings</span><span class="pill">Connected</span></div><div class="row"><span>Your domain</span><span class="pill">Ready</span></div></div></div>
+  <div class="step"><div><b>2</b><h3>Learn your brand</h3><p>We talk about your market, ideal clients, colors and photos.</p></div><div class="screen"><div class="row"><span>Market</span><span class="pill">Your area</span></div><div class="row"><span>Ideal clients</span><span class="pill">Sellers</span></div><div class="row"><span>Colors and photos</span><span class="pill">Added</span></div></div></div>
+  <div class="step"><div><b>3</b><h3>Design</h3><p>You see a first draft of your site and ask for changes.</p></div><div class="screen"><div class="hero-mini">Your name. Your market.</div><div class="row"><span>First draft</span><span class="pill">Review</span></div></div></div>
+  <div class="step"><div><b>4</b><h3>Launch</h3><p>Your site goes live and posts start, each with your approval.</p></div><div class="screen"><div class="row"><span>Website</span><span class="pill">Live</span></div><div class="row"><span>Just listed post</span><span class="pill">Approve</span></div><div class="row"><span>Open house post</span><span class="pill">Scheduled</span></div></div></div>
+  <div class="step"><div><b>5</b><h3>Review</h3><p>We go over what brings inquiries and plan what is next.</p></div><div class="screen"><div class="row"><span>Sample visits this month</span><span class="pill">1,240</span></div><div class="row"><span>Sample inquiries</span><span class="pill">18</span></div><div class="row"><span>Next check-in</span><span class="pill">Booked</span></div></div></div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <h2 class="title">The people behind the work</h2>
+  <p class="sub">You see everything and approve it before it goes out.</p>
   <div class="grid">
-    <div class="box"><h3>1. Listen</h3><p>We learn your market, your clients and what makes you different.</p></div>
-    <div class="box"><h3>2. Build</h3><p>We design your site and first campaigns. You review everything.</p></div>
-    <div class="box"><h3>3. Grow</h3><p>We launch, watch what brings inquiries and keep improving.</p></div>
+    <div class="box"><h3>Onboarding lead</h3><p>Gets your account and brand set up.</p></div>
+    <div class="box"><h3>Designer</h3><p>Shapes your site around your style.</p></div>
+    <div class="box"><h3>Marketing specialist</h3><p>Plans your posts, ads and search pages.</p></div>
+    <div class="box"><h3>Client contact</h3><p>Answers questions and checks in with you.</p></div>
   </div>
 </div></section>
 
@@ -126,6 +185,9 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
   <h2 class="title">Questions agents ask</h2>
   <details><summary>Do I need a website already?</summary><p>No. We can start from scratch or improve what you have.</p></details>
   <details><summary>Who approves what gets published?</summary><p>You do. Nothing goes out under your name without your approval.</p></details>
+  <details><summary>I already have a website. Can you move it?</summary><p>We look at it on the first call and plan the move with you, so you keep what works.</p></details>
+  <details><summary>Do I have to run the marketing myself?</summary><p>No. We prepare it. You review and approve.</p></details>
+  <details><summary>My brokerage gives me a page. Why have my own?</summary><p>Your own site is built around you, not around every agent in the office.</p></details>
   <details><summary>Is the first call a commitment?</summary><p>No. It is a conversation to see whether we are a good fit.</p></details>
 </div></section>
 
