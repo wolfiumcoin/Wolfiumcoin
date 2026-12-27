@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northlight Estate</title>
+<meta name="claude:search" content="Draft landing page for Northlight Estate, a working-name marketing service for real estate agents. Visitors read about websites, marketing and lead follow-up and try a demo call request form that sends nothing.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0f1f1c;--bg2:#17302b;--cream:#f6f1e8;--ink:#14231f;--muted:#b9c7c1;--accent:#e58b62;--line:#2b453f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--cream)}
+h1,h2,h3,.logo{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.1}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
+.logo{font-size:28px;display:flex;gap:10px;align-items:center;white-space:nowrap}
+.btn{display:inline-block;background:var(--accent);color:var(--ink);border:0;border-radius:99px;padding:14px 28px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;padding-top:40px;padding-bottom:80px;align-items:start}
+.hero>*{min-width:0}
+h1{font-size:clamp(44px,6vw,76px)}
+.lead{color:var(--muted);font-size:19px;margin:24px 0;max-width:34em}
+.tags{display:flex;gap:10px;flex-wrap:wrap}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px}
+.art{position:relative;margin-top:36px;height:300px}
+.art svg{width:78%;height:100%;border-radius:16px;display:block}
+.chip{position:absolute;background:var(--cream);color:var(--ink);border-radius:14px;padding:14px 18px;font-size:14px;box-shadow:0 18px 40px #0007}
+.chip small{display:block;color:#5d6f68}
+.c1{right:0;top:40px}.c2{left:16px;bottom:-18px}
+.card{background:var(--cream);color:var(--ink);border-radius:24px;padding:40px}
+.card h2{font-size:34px;margin-bottom:18px}
+ol{list-style:none;counter-reset:s;margin-bottom:24px}
+ol li{counter-increment:s;display:flex;gap:14px;margin-bottom:10px;color:#41544d}
+ol li:before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-size:13px;font-weight:600}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-size:14px;font-weight:500}
+.full{grid-column:1/-1}
+input,select{font:inherit;width:100%;min-width:0;height:52px;padding:0 14px;border:1px solid #bbb4a6;border-radius:8px;background:#fbf8f2;color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--accent)}
+#msg{grid-column:1/-1;font-weight:500}
+section.band{padding:88px 0}
+.light{background:var(--cream);color:var(--ink)}
+h2.title{font-size:clamp(34px,4vw,52px);margin-bottom:40px;max-width:16em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.box{border:1px solid #d8d0c0;border-radius:18px;padding:28px}
+.dark .box{border-color:var(--line);background:var(--bg2)}
+.box h3{font-size:28px;margin-bottom:10px}
+details{border-bottom:1px solid #d8d0c0;padding:20px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:10px;color:#41544d}
+.cta{text-align:center}.cta h2{margin:0 auto 32px}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+@media(max-width:920px){.hero{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}.card{padding:24px}.logo{font-size:23px}header .btn{padding:10px 18px}.c1{top:8px}.chip{font-size:13px;padding:10px 14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 1l3.2 9.8L27 14l-9.8 3.2L14 27l-3.2-9.8L1 14l9.8-3.2z" fill="#e58b62"/></svg>Northlight Estate</div>
+  <a class="btn" href="#start">Book a call</a>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Be the agent clients find first</h1>
+    <p class="lead">A website that shows your best work, marketing that keeps running, and quick follow-up with every new lead. One partner for real estate agents, teams and brokerages.</p>
+    <div class="tags"><span>Websites</span><span>Search &amp; ads</span><span>Lead follow-up</span></div>
+    <div class="art">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a modern house at dusk">
+        <rect width="400" height="300" fill="#2c5a63"/><circle cx="320" cy="70" r="34" fill="#f2c28b"/>
+        <rect y="230" width="400" height="70" fill="#16332c"/>
+        <path d="M50 230V130h170v100zM220 230V95h120v135z" fill="#f6f1e8"/>
+        <path d="M40 130h190v-12H40zM210 95h140V83H210z" fill="#14231f"/>
+        <g fill="#f2b36f"><rect x="70" y="155" width="55" height="75"/><rect x="140" y="155" width="60" height="45"/><rect x="240" y="120" width="80" height="40"/><rect x="240" y="180" width="35" height="50"/></g>
+        <rect x="90" y="248" width="220" height="26" rx="13" fill="#5da3a8"/>
+      </svg>
+      <div class="chip c1"><b>New lead</b><small>Sample: wants to tour this week</small></div>
+      <div class="chip c2"><b>Post ready for review</b><small>Just listed · Approve or edit</small></div>
+    </div>
+  </div>
+
+  <div class="card" id="start">
+    <h2>Start with a 30-minute call</h2>
+    <ol>
+      <li>Tell us about your market and your goals.</li>
+      <li>We look at how you appear when a client searches for you.</li>
+      <li>You leave with clear next steps.</li>
+    </ol>
+    <form id="f">
+      <label>First name *<input id="first" required autocomplete="given-name"></label>
+      <label>Last name *<input id="last" required autocomplete="family-name"></label>
+      <label>Email *<input id="email" type="email" required autocomplete="email"></label>
+      <label>Phone number *<input id="phone" type="tel" required autocomplete="tel"></label>
+      <label>I am an *<select id="role" required><option value="">Please select</option><option>Agent</option><option>Team</option><option>Brokerage</option></select></label>
+      <label>How did you hear about us?<select id="source"><option value="">Please select</option><option>Search</option><option>Social media</option><option>Referral</option><option>Other</option></select></label>
+      <label class="full">Your current website (optional)<input id="site" inputmode="url"></label>
+      <button class="btn full" type="submit">Request my call</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</div>
+
+<section class="band light"><div class="wrap">
+  <h2 class="title">Everything your name needs online</h2>
+  <div class="grid">
+    <div class="box"><h3>Your website</h3><p>A fast, elegant site built around your listings, neighborhoods and story.</p></div>
+    <div class="box"><h3>Search visibility</h3><p>Local pages and content that help buyers and sellers discover you.</p></div>
+    <div class="box"><h3>Ads and social</h3><p>Campaigns and posts prepared for you. You approve them before they go out.</p></div>
+    <div class="box"><h3>Lead follow-up</h3><p>New inquiries get a prompt reply, so you can focus on the conversation.</p></div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <h2 class="title">How we work together</h2>
+  <div class="grid">
+    <div class="box"><h3>1. Listen</h3><p>We learn your market, your clients and what makes you different.</p></div>
+    <div class="box"><h3>2. Build</h3><p>We design your site and first campaigns. You review everything.</p></div>
+    <div class="box"><h3>3. Grow</h3><p>We launch, watch what brings inquiries and keep improving.</p></div>
+  </div>
+</div></section>
+
+<section class="band light"><div class="wrap">
+  <h2 class="title">Questions agents ask</h2>
+  <details><summary>Do I need a website already?</summary><p>No. We can start from scratch or improve what you have.</p></details>
+  <details><summary>Who approves what gets published?</summary><p>You do. Nothing goes out under your name without your approval.</p></details>
+  <details><summary>Is the first call a commitment?</summary><p>No. It is a conversation to see whether we are a good fit.</p></details>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2 class="title">Ready to be easier to find?</h2>
+  <a class="btn" href="#start">Book a call</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">Northlight Estate · Draft with a working name. The form does not send data yet.</div></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  document.getElementById('msg').textContent='Demo only: nothing was sent. The form is not connected yet.';
+});
+</script>
+</body>
+</html>
