@@ -1,4 +1,4 @@
-# Web pro Olgu Rogers
+# olgarogersrealtor.com — web pro Olgu Rogers
 
 Statický web v angličtině. Náhled: otevřete `site/index.html` v prohlížeči.
 Úpravy: údaje jsou v `CONFIG` v `build.py`, potom `python3 build.py`.
@@ -10,7 +10,8 @@ Statický web v angličtině. Náhled: otevřete `site/index.html` v prohlíže�
 - [ ] Nechat texty a disclaimery schválit brokerem
 - [ ] IDX přístup, potom `demo_listings: False` a napojit feed
 - [ ] `form_endpoint` pro formuláře (teď jen otevřou e-mail návštěvníka)
-- [ ] Doména a hosting (stačí jakýkoli statický)
+- [ ] Koupit olgarogersrealtor.com (Namecheap), nahrát složku `site/` na hosting a nastavit DNS
+- [ ] Ověřit, že Olga je členkou NAR (jinak nesmí mít "realtor" v doméně)
 
 ## MLS / IDX
 Přihlášení do MLS nestačí a heslo se do webu nedává. Broker musí schválit IDX přístup u MLS.

@@ -7,6 +7,7 @@ from pathlib import Path
 # Everything in [brackets] still has to be filled in.
 CONFIG = {
     "name": "Olga Rogers",
+    "domain": "olgarogersrealtor.com",
     "brokerage": "[Brokerage Name]",  # Florida requires it in all advertising
     "title": "Licensed Real Estate Sales Associate (Florida)",
     "license": "[License #]",
@@ -109,9 +110,11 @@ def page(file, title, body, contact=True):
     socials = "".join(f'<a href="{escape(u)}" rel="noopener">{n}</a>' for n, u in C["socials"].items() if u)
     demo = '<div class="demo">Preview — all properties shown are made-up samples, not real listings.</div>' if C["demo_listings"] else ""
     contact_block = f'<section class="section" id="contact"><h2><span>Get in</span> Touch</h2>{form()}</section>' if contact else ""
+    noindex = '<meta name="robots" content="noindex">' if C["demo_listings"] else ""
     html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{C["name"]}, Miami, Florida real estate. Search homes and condos for sale.">
+<link rel="canonical" href="https://{C["domain"]}/{"" if file == "index.html" else file}">{noindex}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Playfair+Display&family=Lato:wght@300;400;700&display=swap">
 <link rel="stylesheet" href="assets/style.css"></head><body>
