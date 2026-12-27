@@ -16,10 +16,14 @@ CONFIG = {
     "address": "[Office address], Miami, FL",
     "form_endpoint": "",  # e.g. a form service URL; empty = opens the visitor's mail app
     "socials": {"Facebook": "", "Instagram": "", "LinkedIn": "", "YouTube": "", "TikTok": ""},
+    "idx_url": "",  # IDX frame link from Flexmls/Matrix; when set it replaces all sample listings
     "demo_listings": True,  # set False once the MLS/IDX feed is connected
 }
 C = {k: (escape(v) if isinstance(v, str) else v) for k, v in CONFIG.items()}
 OUT = Path(__file__).parent / "site"
+if CONFIG["idx_url"]:
+    C["demo_listings"] = False
+SEARCH_LINK = '<p class="center"><a class="btn" href="listings.html">Search MLS Listings</a></p>'
 
 COMMUNITIES = [
     ("Miami Beach", "miami-beach", "Ocean breezes, Art Deco streets and waterfront condos."),
@@ -162,6 +166,11 @@ def build():
 weigh your options and stay on top of every step, from the first showing to the closing table.</p><a class="btn" href="about.html">Learn More</a></div></section>
 <section class="section"><h2><span>Featured</span> Properties</h2><div class="grid">{"".join(map(card, active[:6]))}</div><p class="center"><a class="btn" href="listings.html">View All Listings</a></p></section>
 <section class="section"><h2><span>Featured</span> Communities</h2><div class="tiles">{tiles}</div></section>'''
+    if C["idx_url"]:  # no sample data next to the live MLS search
+        start, end = home.index('<form class="quick"'), home.index('<section class="cta">')
+        home = home[:start] + SEARCH_LINK + home[end:]
+        start, end = home.index('<section class="section"><h2><span>Featured</span> Properties'), home.index('<section class="section"><h2><span>Featured</span> Communities')
+        home = home[:start] + home[end:]
     page("index.html", f"{C['name']} | Miami, FL Real Estate", home)
 
     zips = [(z, z) for z in sorted({l["zip"] for l in LISTINGS})]
@@ -177,6 +186,8 @@ weigh your options and stay on top of every step, from the first showing to the 
 <label>Sort<select name="sort"><option value="high">Price: High to Low</option><option value="low">Price: Low to High</option></select></label>
 <button class="btn">Search</button><button type="reset" class="link">Reset</button></form>
 <p id="count" role="status"></p><div id="results" class="grid"></div><div id="pager"></div></section>'''
+    if C["idx_url"]:
+        listings = f'<section class="banner"><h1>Listings</h1></section><iframe class="idx" src="{C["idx_url"]}" title="MLS property search"></iframe>'
     page("listings.html", f"Listings | {C['name']}", listings)
     page("listing.html", f"Property | {C['name']}", f'<section class="section" id="detail"></section><section class="section" id="contact"><h2><span>Ask about</span> this property</h2>{form("Property inquiry")}</section>', contact=False)
 
@@ -197,7 +208,8 @@ weigh your options and stay on top of every step, from the first showing to the 
     for name, slug, blurb in COMMUNITIES:
         here = [l for l in active if l["city"] == name]
         page(f"community-{slug}.html", f"{name} Homes for Sale | {C['name']}",
-             f'<section class="banner"><h1>{name}</h1><p>{blurb}</p></section><section class="section"><div class="grid">{"".join(map(card, here))}</div></section>')
+             f'<section class="banner"><h1>{name}</h1><p>{blurb}</p></section><section class="section">' +
+             (SEARCH_LINK if C["idx_url"] else f'<div class="grid">{"".join(map(card, here))}</div>') + '</section>')
 
 
 if __name__ == "__main__":

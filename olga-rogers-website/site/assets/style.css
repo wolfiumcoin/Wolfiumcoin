@@ -64,3 +64,4 @@ footer{background:#f5f2ec;text-align:center;padding:50px 6%}footer p{margin-top:
  .grid,.cta,.contact{grid-template-columns:1fr}.tile,.tile:nth-child(n+4){grid-column:1/-1;height:180px}
  .logo{font-size:22px}.topbar{justify-content:center;flex-wrap:wrap;gap:4px 18px}
 }
+.idx{display:block;width:100%;height:85vh;min-height:700px;border:0}

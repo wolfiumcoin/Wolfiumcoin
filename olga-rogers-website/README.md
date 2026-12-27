@@ -14,6 +14,10 @@ Statický web v angličtině. Náhled: otevřete `site/index.html` v prohlíže�
 - [ ] Ověřit, že Olga je členkou NAR (jinak nesmí mít "realtor" v doméně)
 
 ## MLS / IDX
+Nejrychlejší cesta: ve Flexmls/Matrix vygenerovat bezplatný IDX odkaz pro vložení do stránky,
+vložit ho do `idx_url` v `build.py` a spustit build. Ukázkové listingy tím zmizí.
+Žádost o datový feed: https://rworld.com/idx
+
 Přihlášení do MLS nestačí a heslo se do webu nedává. Broker musí schválit IDX přístup u MLS.
 Pak buď hotový IDX widget (rychlejší, měsíční poplatek), nebo datový feed (vyžaduje server,
 který drží klíč). Ukázková data čte jen `site/assets/app.js` a `build.py`. Povinný MLS disclaimer
