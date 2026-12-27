@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Northlight Estate</title>
 <meta name="claude:search" content="Draft landing page for Northlight Estate, a working-name marketing service for real estate agents. Visitors read about websites, marketing and lead follow-up and try a demo call request form that sends nothing.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--bg:#0f1f1c;--bg2:#17302b;--cream:#f6f1e8;--ink:#14231f;--muted:#b9c7c1;--accent:#e58b62;--line:#2b453f}
+:root{--bg:#0b1614;--bg2:#12221f;--cream:#f4efe5;--ink:#14201d;--muted:#aab8b2;--accent:#c9a27a;--line:#24352f}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font:16px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--cream)}
-h1,h2,h3,.logo{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.1}
+h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.1}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
 .logo{font-size:28px;display:flex;gap:10px;align-items:center;white-space:nowrap}
-.btn{display:inline-block;background:var(--accent);color:var(--ink);border:0;border-radius:99px;padding:14px 28px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn{display:inline-block;background:var(--accent);color:var(--ink);border:0;border-radius:2px;padding:16px 32px;font:500 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer}
 .btn:hover{filter:brightness(1.07)}
 .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;padding-top:40px;padding-bottom:80px;align-items:start}
 .hero>*{min-width:0}
@@ -24,8 +24,8 @@ h1{font-size:clamp(44px,6vw,76px)}
 .lead{color:var(--muted);font-size:19px;margin:24px 0;max-width:34em}
 .tags{display:flex;gap:10px;flex-wrap:wrap}
 .tags span{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px}
-.art{position:relative;margin-top:36px;height:300px}
-.art svg{width:78%;height:100%;border-radius:16px;display:block}
+.art{position:relative;margin-top:36px;height:380px}
+.photo{width:92%;height:100%;object-fit:cover;border-radius:4px;display:block}
 .chip{position:absolute;background:var(--cream);color:var(--ink);border-radius:14px;padding:14px 18px;font-size:14px;box-shadow:0 18px 40px #0007}
 .chip small{display:block;color:#5d6f68}
 .c1{right:0;top:40px}.c2{left:16px;bottom:-18px}
@@ -40,7 +40,7 @@ label{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-s
 input,select{font:inherit;width:100%;min-width:0;height:52px;padding:0 14px;border:1px solid #bbb4a6;border-radius:8px;background:#fbf8f2;color:var(--ink)}
 input:focus,select:focus{outline:2px solid var(--accent)}
 #msg{grid-column:1/-1;font-weight:500}
-section.band{padding:88px 0}
+section.band{padding:120px 0}
 .light{background:var(--cream);color:var(--ink)}
 h2.title{font-size:clamp(34px,4vw,52px);margin-bottom:40px;max-width:16em}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
@@ -59,8 +59,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
 .screen{background:#fff;color:var(--ink);border:1px solid #e3dccd;border-radius:14px;padding:16px;margin-top:20px;font-size:14px}
 .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #eee8dc}
 .row:last-child{border:0}
-.pill{background:#fbe3d6;border-radius:99px;padding:1px 10px;font-size:12px;font-weight:600;white-space:nowrap;align-self:center}
-.hero-mini{background:linear-gradient(135deg,#2c5a63,#16332c);color:var(--cream);border-radius:8px;padding:28px 16px;font:26px "Instrument Serif",serif;margin-bottom:8px}
+.pill{background:#efe4d2;border-radius:99px;padding:1px 10px;font-size:12px;font-weight:600;white-space:nowrap;align-self:center}
+.hero-mini{background:linear-gradient(135deg,#2c5a63,#16332c);color:var(--cream);border-radius:8px;padding:28px 16px;font:26px "Cormorant Garamond",serif;margin-bottom:8px}
 .bubble{border-radius:12px;padding:8px 12px;margin:6px 0;background:#f1ece1;max-width:85%}
 .bubble.us{background:var(--ink);color:var(--cream);margin-left:auto}
 .week{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
@@ -71,17 +71,32 @@ section,#start{scroll-margin-top:96px}
 .three{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
 .step{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:36px 0;border-top:1px solid #d8d0c0}
 .step>*{min-width:0}
-.step b{font:400 64px/1 "Instrument Serif",serif;color:#b85c36}
+.step b{font:400 64px/1 "Cormorant Garamond",serif;color:#8f6b45}
 .step h3{font-size:32px;margin:8px 0}
 .step .screen{margin:0}
 @media(max-width:700px){.step{grid-template-columns:1fr;gap:20px}}
+.card,.box,.screen,.chip,.photo,.bubble,.hero-mini,.week div{border-radius:4px}
+.tags span{border-radius:2px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+input,select{border-radius:2px}
+.btn,.box{transition:transform .3s,filter .3s,border-color .3s}
+.box:hover{transform:translateY(-4px);border-color:var(--accent)}
+h2.title:before{content:"";display:block;width:48px;height:1px;background:var(--accent);margin-bottom:24px}
+.cta h2.title:before{margin-inline:auto}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.wide{position:relative;height:min(72vh,620px)}
+.wide img{width:100%;height:100%;object-fit:cover;display:block}
+.wide figcaption{position:absolute;inset:auto 0 0;padding:96px 24px 40px;text-align:center;font:clamp(28px,4vw,48px)/1.15 "Cormorant Garamond",serif;background:linear-gradient(transparent,#0b1614e6)}
+.cta{background:linear-gradient(#0b1614b8,#0b1614d9),url(img/detail.jpg) center/cover}
+@media(max-width:920px){section.band{padding:80px 0}}
 @media(max-width:920px){.hero{grid-template-columns:1fr}}
 @media(max-width:520px){form{grid-template-columns:1fr}.card{padding:24px}.logo{font-size:23px}header .btn{padding:10px 18px}.c1{top:8px}.chip{font-size:13px;padding:10px 14px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <div class="logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 1l3.2 9.8L27 14l-9.8 3.2L14 27l-3.2-9.8L1 14l9.8-3.2z" fill="#e58b62"/></svg>Northlight Estate</div>
+  <div class="logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 1l3.2 9.8L27 14l-9.8 3.2L14 27l-3.2-9.8L1 14l9.8-3.2z" fill="#c9a27a"/></svg>Northlight Estate</div>
   <a class="btn" href="#start">Book a call</a>
 </div></header>
 
@@ -92,14 +107,7 @@ section,#start{scroll-margin-top:96px}
     <p class="lead">A website that shows your best work, marketing that keeps running, and quick follow-up with every new lead. One partner for real estate agents, teams and brokerages.</p>
     <div class="tags"><span>Websites</span><span>Search &amp; ads</span><span>Lead follow-up</span></div>
     <div class="art">
-      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a modern house at dusk">
-        <rect width="400" height="300" fill="#2c5a63"/><circle cx="320" cy="70" r="34" fill="#f2c28b"/>
-        <rect y="230" width="400" height="70" fill="#16332c"/>
-        <path d="M50 230V130h170v100zM220 230V95h120v135z" fill="#f6f1e8"/>
-        <path d="M40 130h190v-12H40zM210 95h140V83H210z" fill="#14231f"/>
-        <g fill="#f2b36f"><rect x="70" y="155" width="55" height="75"/><rect x="140" y="155" width="60" height="45"/><rect x="240" y="120" width="80" height="40"/><rect x="240" y="180" width="35" height="50"/></g>
-        <rect x="90" y="248" width="220" height="26" rx="13" fill="#5da3a8"/>
-      </svg>
+      <img class="photo" src="img/villa.jpg" width="1400" height="1050" alt="Waterfront villa with a pool at dusk (AI-generated image)">
       <div class="chip c1"><b>New lead</b><small>Sample: wants to tour this week</small></div>
       <div class="chip c2"><b>Post ready for review</b><small>Just listed · Approve or edit</small></div>
     </div>
@@ -135,6 +143,8 @@ section,#start{scroll-margin-top:96px}
     <div class="box"><h3>Slow replies</h3><p>An inquiry sent late at night can wait until the next day.</p></div>
   </div>
 </div></section>
+
+<figure class="wide"><img src="img/interior.jpg" width="1800" height="1013" loading="lazy" alt="Living room opening onto calm water (AI-generated image)"><figcaption>Your listings deserve to be seen like this.</figcaption></figure>
 
 <section class="band light"><div class="wrap">
   <h2 class="title">Get seen, get visits, get inquiries</h2>
@@ -197,9 +207,14 @@ section,#start{scroll-margin-top:96px}
 </div></section>
 </main>
 
-<footer><div class="wrap">Northlight Estate · Draft with a working name. The form does not send data yet.</div></footer>
+<footer><div class="wrap">Northlight Estate · Draft with a working name. Photos are AI-generated illustrations, not real listings. The form does not send data yet.</div></footer>
 
 <script>
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('section .wrap').forEach(e=>{e.classList.add('reveal');io.observe(e)});
+}
 document.getElementById('f').addEventListener('submit',e=>{
   e.preventDefault();
   document.getElementById('msg').textContent='Demo only: nothing was sent. The form is not connected yet.';
