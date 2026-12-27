@@ -8,7 +8,7 @@ from pathlib import Path
 CONFIG = {
     "name": "Olga Rogers",
     "domain": "olgarogersrealtor.com",
-    "brokerage": "[Brokerage Name]",  # Florida requires it in all advertising
+    "brokerage": "LoKation Real Estate",  # Florida requires it in all advertising
     "title": "Licensed Real Estate Sales Associate (Florida)",
     "license": "[License #]",
     "phone": "[Phone]",
